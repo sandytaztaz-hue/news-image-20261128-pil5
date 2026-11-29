@@ -33,7 +33,7 @@ def F(path, size):
 f_mast = F(FD + "DejaVuSerif-Bold.ttf", 45)
 f_sub = F(FL + "LiberationSerif-Italic.ttf", 17)
 f_chip = F(FD + "DejaVuSans-Bold.ttf", 11)
-f_strip = F(FD + "DejaVuSans-Bold.ttf", 11)
+f_strip = F(FD + "DejaVuSans-Bold.ttf", 10)
 f_kick = F(FD + "DejaVuSans-Bold.ttf", 12)
 f_hhero = F(FD + "DejaVuSerif-Bold.ttf", 15)
 f_hmed = F(FD + "DejaVuSerif-Bold.ttf", 12)
